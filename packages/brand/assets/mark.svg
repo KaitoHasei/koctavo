@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 3 56 56">
+  <title>Koctavo</title>
+  <g stroke-linejoin="round" stroke-width="0">
+    <polygon fill="currentColor" stroke="currentColor" points="17,15 30,15 30,58 12,34"/>
+    <polygon fill="currentColor" stroke="currentColor" points="34,15 47,15 52,34 34,58"/>
+    <polygon fill="var(--brand-mark-accent)" stroke="var(--brand-mark-accent)" points="17,4 47,4 47,11 17,11"/>
+  </g>
+</svg>

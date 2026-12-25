@@ -1,0 +1,26 @@
+{
+  "name": "@app/brand",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The shared identity of every client: design tokens, the mark, the logo and the font.",
+  "license": "MIT",
+  "exports": {
+    ".": "./generated/tokens.ts",
+    "./tokens.css": "./generated/tokens.css",
+    "./mark": "./generated/mark.ts",
+    "./logo": "./generated/logo.ts",
+    "./favicon.svg": "./generated/favicon.svg",
+    "./icon.ico": "./generated/icon.ico",
+    "./font": "./font.mjs"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/lexend": "5.3.1"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.1"
+  }
+}

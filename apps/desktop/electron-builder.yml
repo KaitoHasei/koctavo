@@ -1,0 +1,34 @@
+appId: com.kmicroapps.koctavo
+productName: Koctavo
+extraMetadata:
+  name: koctavo
+directories:
+  output: dist/installer
+  buildResources: installer
+files:
+  - dist/main/**
+  - dist/window/**
+  - package.json
+  - '!node_modules/**'
+extraFiles:
+  - from: ../../LICENSE
+    to: LICENSE.txt
+  - from: dist/THIRD-PARTY-LICENSES.md
+    to: THIRD-PARTY-LICENSES.md
+npmRebuild: false
+publish: null
+win:
+  target:
+    - target: nsis
+      arch: x64
+  icon: ../../packages/brand/generated/icon.ico
+nsis:
+  include: installer.nsh
+  packElevateHelper: false
+  oneClick: true
+  perMachine: false
+  createStartMenuShortcut: true
+  createDesktopShortcut: false
+  deleteAppDataOnUninstall: true
+  differentialPackage: false
+  artifactName: Koctavo-Setup-${version}.${ext}
